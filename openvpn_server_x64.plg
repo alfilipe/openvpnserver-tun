@@ -181,9 +181,8 @@ openvpnserver version 3 64Bit with easyrsa V3
 <MD5>1c99acc563a57cf278c057edc43ec8f1</MD5>
 </FILE>
 
-<FILE Name="&pkgs;openvpn-2.4.6-x86_64-2.txz" Run="upgradepkg --install-new">
-<URL>&gitpkgURL;/openvpn-2.4.6-x86_64-2.txz</URL>
-<MD5>67b625b30a71a76d765c60c24cf3e2ac</MD5>
+<FILE Name="&pkgs;openvpn-2.7.10-x86_64-1.txz" Run="upgradepkg --install-new">
+<URL>&gitpkgURL;/openvpn-2.7.10-x86_64-1.txz</URL>
 </FILE>
 
 <!--
