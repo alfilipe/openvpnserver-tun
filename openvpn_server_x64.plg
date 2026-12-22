@@ -30,6 +30,9 @@
 
 <CHANGES>
 ##&name;
+###2026.21.22.03-tun
+- fixed for OpenSSL 3
+- changed the expect o get the PEM certificate
 ###2024.07.31.0-tun
 - fixed settings page
 ###2024.07.31-tun
